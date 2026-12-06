@@ -24,7 +24,7 @@ pip install ft-pandas-ta
 
 ## الكلمات اللي بتضيفها
 
-**159 عنصراً عربياً** (الدوال: 159، الثوابت: 0).
+**158 عنصراً عربياً** (الدوال: 158، الثوابت: 0).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -184,6 +184,5 @@ pip install ft-pandas-ta
 | `بانداس_تا_كوستوم_جلب_مودول_فونكتيونس` | `pandas_ta.custom.get_module_functions` | دالة |
 | `بانداس_تا_كوستوم_حمّل_ينديكاتور_مودول` | `pandas_ta.custom.load_indicator_module` | دالة |
 | `بانداس_تا_كوستوم_يمبورت_دير` | `pandas_ta.custom.import_dir` | دالة |
-| `بانداس_تا_ما_ما` | `pandas_ta.ma.ma` | دالة |
 | `بانداس_تا_وتيلس_بيانات_الفافانتاج_اف` | `pandas_ta.utils.data.alphavantage.av` | دالة |
 | `بانداس_تا_وتيلس_بيانات_ياهوفينانك_يف` | `pandas_ta.utils.data.yahoofinance.yf` | دالة |
