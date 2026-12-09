@@ -1,20 +1,20 @@
 {
-  "name": "ft_pandas_ta",
-  "package": "ft-pandas-ta",
-  "version": "1.0.0",
-  "title": "مكتبة ft_pandas_ta — مكتبة pandas_ta للغة APL للغة APL",
-  "description": "مكتبة pandas_ta للغة APL. كلمات عربية للغة APL تلف حزمة pandas_ta.",
-  "entry": "ft_pandas_ta_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ft-pandas-ta"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ft_pandas_ta"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ft_pandas_ta"
+ "name": "ft_pandas_ta",
+ "package": "ft-pandas-ta",
+ "version": "1.0.0",
+ "title": "مكتبة ft_pandas_ta للغة APL",
+ "description": "مكتبة pandas_ta للغة APL. كلمات عربية للغة APL تلف حزمة pandas_ta.",
+ "entry": "ft_pandas_ta_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ft-pandas-ta"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ft_pandas_ta"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ft_pandas_ta"
 }
